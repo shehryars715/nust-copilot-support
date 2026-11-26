@@ -27,6 +27,10 @@ chat panel, and can submit your assignments when you confirm.
   that course or assignment. Pages on other sites are never read.
 - **The names and sizes of files you attach** in the chat. The files themselves stay in your browser and go only to the
   LMS, when you confirm a submission.
+- **Usage statistics.** When you ask a question or your data syncs, we record when it happened, how long the answer
+  took, its AI cost, which features were used (for example "attendance" or "lecture file") and whether it worked. They
+  never include your messages, the answers, your LMS or Qalam data, file names or your username. We use them only to
+  keep the service working and affordable.
 
 We do not collect your location, your browsing history outside the LMS and Qalam, or health or financial information,
 and we use no analytics or advertising tools.
@@ -61,8 +65,9 @@ purposes described.
 ## Data retention and deletion
 
 - Each sign-in creates a separate account for that browser. **Sign out** (in the chat panel's settings or the
-  extension's options page) deletes that account and everything stored for it on our service immediately, and removes
-  your NUST login from the browser.
+  extension's options page) deletes that account, your synced data and your chats from our service immediately, and
+  removes your NUST login from the browser.
+- Usage statistics are deleted after 90 days. Once your account is deleted they can no longer be linked to you.
 - Accounts that are not used for 90 days are deleted automatically. If you uninstall the extension without signing out,
   your account is deleted after 90 days.
 - Starting a new chat keeps your previous conversations (the last 20) with your account until you sign out. There are no
