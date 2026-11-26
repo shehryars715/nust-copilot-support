@@ -7,7 +7,9 @@ Deadlines, attendance, marks, results, timetable and lecture files, answered fro
 
 > NUST Copilot is made by students. It is **not affiliated with or endorsed by NUST**.
 
-![Deadlines](screenshots/screenshot-1.png)
+[![NUST Copilot answering "what's due this week?" in its chat panel](media/demo.gif)](media/demo.mp4)
+
+**[Watch the one-minute demo](media/demo.mp4)** (recorded with a sample student account, no real student data).
 
 ## What it does
 
