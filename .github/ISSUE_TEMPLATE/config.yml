@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy, data or account request
+    url: mailto:shehryar0707@gmail.com
+    about: Ask what is stored about you or have it deleted. Please email; don't post personal data in a public issue.
+  - name: Security problem
+    url: https://github.com/shehryars715/nust-copilot-support/blob/main/SECURITY.md
+    about: Report privately by email, not in a public issue.
+  - name: Privacy policy
+    url: https://shehryars715.github.io/nust-copilot-support/privacy/
+    about: What NUST Copilot collects, why, and how to delete it.

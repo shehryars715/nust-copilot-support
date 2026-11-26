@@ -1,0 +1,42 @@
+name: Something isn't working
+description: A wrong answer, an error, or a part of the extension that doesn't work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post your password, registration number, marks, or anything else from your LMS or Qalam account.** This page is public.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you ask or click, what did you expect, and what did you get instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - Signing in
+        - Deadlines
+        - Attendance
+        - Marks or results
+        - Timetable or datesheet
+        - Lecture files (summary, preview, download)
+        - Submitting an assignment
+        - Reload / data out of date
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Extension version
+      description: chrome://extensions shows it under NUST Copilot.
+      placeholder: "0.2.0"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Error text shown in the panel, or a screenshot with personal details blurred.

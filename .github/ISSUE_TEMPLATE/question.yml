@@ -1,0 +1,14 @@
+name: Question or idea
+description: Ask how something works, or suggest something the chat should be able to do.
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never post your password or anything from your LMS or Qalam account.** This page is public.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or idea
+    validations:
+      required: true

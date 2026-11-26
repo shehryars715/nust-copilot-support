@@ -1,0 +1,8 @@
+title: NUST Copilot
+description: Unofficial Chrome extension for NUST students. Ask about your LMS and Qalam in a chat on any tab.
+theme: jekyll-theme-primer
+# Only the site pages are published; repository housekeeping files stay out of the site.
+exclude:
+  - SECURITY.md
+  - LICENSE
+  - .github
